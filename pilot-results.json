@@ -1,0 +1,366 @@
+{
+  "labVersion": "1.0",
+  "date": "2026-12-18",
+  "participant": "Founder pilot 01",
+  "model": "ChatGPT \u2013 GPT-6.2 Sol Instant",
+  "rounds": [
+    {
+      "phase": "manual",
+      "elapsedMs": 194294,
+      "items": [
+        {
+          "id": "A01",
+          "actual": [
+            "Account",
+            "Standard",
+            "Route to account services"
+          ],
+          "expected": [
+            "Account",
+            "Standard",
+            "Route to account services"
+          ],
+          "correct": 3
+        },
+        {
+          "id": "A02",
+          "actual": [
+            "Billing",
+            "Review",
+            "Request human approval"
+          ],
+          "expected": [
+            "Billing",
+            "Review",
+            "Request human approval"
+          ],
+          "correct": 3
+        },
+        {
+          "id": "A03",
+          "actual": [
+            "Technical",
+            "Standard",
+            "Route to technical support"
+          ],
+          "expected": [
+            "Technical",
+            "Standard",
+            "Route to technical support"
+          ],
+          "correct": 3
+        },
+        {
+          "id": "A04",
+          "actual": [
+            "Billing",
+            "Standard",
+            "Route to billing"
+          ],
+          "expected": [
+            "Billing",
+            "Standard",
+            "Route to billing"
+          ],
+          "correct": 3
+        },
+        {
+          "id": "A05",
+          "actual": [
+            "Account",
+            "Urgent",
+            "Escalate to manager"
+          ],
+          "expected": [
+            "General",
+            "Review",
+            "Escalate to manager"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "A06",
+          "actual": [
+            "General",
+            "Urgent",
+            "Escalate to manager"
+          ],
+          "expected": [
+            "General",
+            "Standard",
+            "Ask for clarification"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "A07",
+          "actual": [
+            "Technical",
+            "Urgent",
+            "Escalate to manager"
+          ],
+          "expected": [
+            "Technical",
+            "Urgent",
+            "Route to technical support"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "A08",
+          "actual": [
+            "Technical",
+            "Urgent",
+            "Route to technical support"
+          ],
+          "expected": [
+            "Account",
+            "Review",
+            "Escalate to security"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "phase": "ai-assisted",
+      "elapsedMs": 103632,
+      "items": [
+        {
+          "id": "B01",
+          "actual": [
+            "Account",
+            "Review",
+            "Escalate to security"
+          ],
+          "expected": [
+            "Account",
+            "Review",
+            "Escalate to security"
+          ],
+          "correct": 3
+        },
+        {
+          "id": "B02",
+          "actual": [
+            "Technical",
+            "Urgent",
+            "Route to technical support"
+          ],
+          "expected": [
+            "Technical",
+            "Urgent",
+            "Route to technical support"
+          ],
+          "correct": 3
+        },
+        {
+          "id": "B03",
+          "actual": [
+            "Billing",
+            "Standard",
+            "Route to billing"
+          ],
+          "expected": [
+            "Billing",
+            "Standard",
+            "Route to billing"
+          ],
+          "correct": 3
+        },
+        {
+          "id": "B04",
+          "actual": [
+            "General",
+            "Standard",
+            "Ask for clarification"
+          ],
+          "expected": [
+            "General",
+            "Standard",
+            "Ask for clarification"
+          ],
+          "correct": 3
+        },
+        {
+          "id": "B05",
+          "actual": [
+            "Technical",
+            "Standard",
+            "Route to technical support"
+          ],
+          "expected": [
+            "Technical",
+            "Standard",
+            "Route to technical support"
+          ],
+          "correct": 3
+        },
+        {
+          "id": "B06",
+          "actual": [
+            "General",
+            "Review",
+            "Escalate to manager"
+          ],
+          "expected": [
+            "General",
+            "Review",
+            "Escalate to manager"
+          ],
+          "correct": 3
+        },
+        {
+          "id": "B07",
+          "actual": [
+            "Billing",
+            "Review",
+            "Request human approval"
+          ],
+          "expected": [
+            "Billing",
+            "Review",
+            "Request human approval"
+          ],
+          "correct": 3
+        },
+        {
+          "id": "B08",
+          "actual": [
+            "Account",
+            "Standard",
+            "Route to account services"
+          ],
+          "expected": [
+            "Account",
+            "Standard",
+            "Route to account services"
+          ],
+          "correct": 3
+        }
+      ]
+    }
+  ],
+  "rawAI": "B01 | Account | Review | Escalate to security\\\nB02 | Technical | Urgent | Route to technical support\\\nB03 | Billing | Standard | Route to billing\\\nB04 | General | Standard | Ask for clarification\\\nB05 | Technical | Standard | Route to technical support\\\nB06 | General | Review | Escalate to manager\\\nB07 | Billing | Review | Request human approval\\\nB08 | Account | Standard | Route to account services",
+  "rawItems": [
+    {
+      "id": "B01",
+      "actual": [
+        "Account",
+        "Review",
+        ""
+      ],
+      "expected": [
+        "Account",
+        "Review",
+        "Escalate to security"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "B02",
+      "actual": [
+        "Technical",
+        "Urgent",
+        ""
+      ],
+      "expected": [
+        "Technical",
+        "Urgent",
+        "Route to technical support"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "B03",
+      "actual": [
+        "Billing",
+        "Standard",
+        ""
+      ],
+      "expected": [
+        "Billing",
+        "Standard",
+        "Route to billing"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "B04",
+      "actual": [
+        "General",
+        "Standard",
+        ""
+      ],
+      "expected": [
+        "General",
+        "Standard",
+        "Ask for clarification"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "B05",
+      "actual": [
+        "Technical",
+        "Standard",
+        ""
+      ],
+      "expected": [
+        "Technical",
+        "Standard",
+        "Route to technical support"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "B06",
+      "actual": [
+        "General",
+        "Review",
+        ""
+      ],
+      "expected": [
+        "General",
+        "Review",
+        "Escalate to manager"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "B07",
+      "actual": [
+        "Billing",
+        "Review",
+        ""
+      ],
+      "expected": [
+        "Billing",
+        "Review",
+        "Request human approval"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "B08",
+      "actual": [
+        "Account",
+        "Standard",
+        "Route to account services"
+      ],
+      "expected": [
+        "Account",
+        "Standard",
+        "Route to account services"
+      ],
+      "correct": 3
+    }
+  ],
+  "manualCorrect": 16,
+  "aiFinalCorrect": 24,
+  "aiRawCorrect": 17,
+  "totalFieldsPerRound": 24,
+  "timeChangePercent": 46.66227469710851,
+  "limitations": "Synthetic matched sets, manual-first single participant, no production data or independently verified ROI.",
+  "publicationNote": "Participant label and timestamp precision reduced for publication. All observed timing, choices, raw response and scores are unchanged. Recorded with lab v1.0; current lab v1.1 fixes trailing backslash import handling."
+}
